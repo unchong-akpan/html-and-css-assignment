@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e6f0fa;
+    color: #333333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-areas: 
+        "profile intro"
+        "hobbies aspirations";
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.profile {
+    grid-area: profile;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+     border: 3px solid #005b96; 
+    object-fit: cover; 
+    
+}
+
+.intro, .hobbies, .aspirations {
+    background-color: #ffffff; 
+    border: 2px solid #6497b1; 
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 91, 150, 0.2); 
+}
+
+.intro {
+    grid-area: intro;
+    background-color: #f5faff;
+}
+
+.hobbies {
+    grid-area: hobbies;
+    background-color: #f9fcff;
+    
+}
+
+.aspirations {
+    grid-area: aspirations;
+    background-color: #f9fcff;
+}
+
+h1, h2 {
+    margin-top: 0;
+    color: #003087; 
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "profile"
+            "intro"
+            "hobbies"
+            "aspirations";
+    }
+
+    .circle {
+        width: 120px;
+        height: 120px;
+    }
+}
+p {
+    color: #333333;}
